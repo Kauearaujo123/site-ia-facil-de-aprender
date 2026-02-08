@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IA Simples para Iniciantes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="container">
+      <div class="brand">
+        <span class="logo">🤖</span>
+        <div>
+          <h1>IA Fácil</h1>
+          <p>Um site simples para entender Inteligência Artificial do zero.</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#comeco">Começo</a>
+        <a href="#o-que-e">O que é IA?</a>
+        <a href="#exemplos">Exemplos</a>
+        <a href="#glossario">Glossário</a>
+        <a href="#prompts">Prompts</a>
+        <a href="#quiz">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="comeco">
+      <div class="hero-text">
+        <h2>Aprenda IA sem complicação</h2>
+        <p>
+          Aqui você vai entender o básico em poucos minutos, com exemplos práticos,
+          um glossário e um gerador de prompts para começar a usar IA hoje.
+        </p>
+
+        <div class="cta">
+          <a class="btn" href="#o-que-e">Começar agora</a>
+          <button class="btn ghost" id="btnModo">Alternar modo</button>
+        </div>
+
+        <div class="tips">
+          <div class="card small">
+            <h3>✅ Sem termos difíceis</h3>
+            <p>Explicações simples, com linguagem do dia a dia.</p>
+          </div>
+          <div class="card small">
+            <h3>🎯 Direto ao ponto</h3>
+            <p>O que é, pra que serve e como usar com segurança.</p>
+          </div>
+          <div class="card small">
+            <h3>🧠 Treine com prática</h3>
+            <p>Quiz rápido e prompts prontos para copiar.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-box">
+        <div class="card">
+          <h3>O que você vai aprender</h3>
+          <ul class="list">
+            <li>O que é IA (em 30 segundos)</li>
+            <li>Exemplos do dia a dia</li>
+            <li>Glossário: chatbot, modelo, prompt…</li>
+            <li>Como fazer perguntas melhores (prompts)</li>
+            <li>Um quiz para testar o que entendeu</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid2" id="o-que-e">
+      <div class="card">
+        <h2>O que é Inteligência Artificial?</h2>
+        <p>
+          IA é quando um programa consegue <b>reconhecer padrões</b> e
+          <b>ajudar a tomar decisões</b> com base em dados (textos, imagens, áudio…).
+        </p>
+        <p class="note">
+          Pense assim: é como um “assistente” que aprendeu com muitos exemplos.
+        </p>
+
+        <div class="accordion">
+          <button class="acc-btn" data-target="acc1">📌 IA é um robô?</button>
+          <div class="acc-panel" id="acc1">
+            <p>Não necessariamente. IA pode estar só no software, tipo no celular ou no computador.</p>
+          </div>
+
+          <button class="acc-btn" data-target="acc2">📌 IA “pensa” igual gente?</button>
+          <div class="acc-panel" id="acc2">
+            <p>Não. Ela gera respostas com base em padrões, mas pode errar ou “inventar”.</p>
+          </div>
+
+          <button class="acc-btn" data-target="acc3">📌 Para que serve?</button>
+          <div class="acc-panel" id="acc3">
+            <p>Para ajudar com textos, organização, ideias, estudos, imagens, atendimento e muito mais.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Boas práticas (bem importantes)</h2>
+        <ul class="list">
+          <li><b>Não confie 100%</b>: sempre confira informações importantes.</li>
+          <li><b>Não coloque dados pessoais</b>: senha, CPF, endereço, etc.</li>
+          <li><b>Peça passo a passo</b>: IA funciona melhor quando você dá contexto.</li>
+          <li><b>Seja específico</b>: diga objetivo, público e formato do resultado.</li>
+        </ul>
+
+        <div class="highlight">
+          <p><b>Dica rápida:</b> “Faça um texto” é fraco.</p>
+          <p>Melhor: “Escreva um texto curto para Instagram sobre X, tom divertido, 120 palavras, com 3 hashtags.”</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="exemplos">
+      <h2>Exemplos de IA no dia a dia</h2>
+      <div class="examples">
+        <button class="chip" data-example="texto">✍️ Ajudar a escrever</button>
+        <button class="chip" data-example="estudo">📚 Estudar e resumir</button>
+        <button class="chip" data-example="imagem">🖼️ Criar imagens</button>
+        <button class="chip" data-example="planejar">🗓️ Planejar rotina</button>
+        <button class="chip" data-example="negocio">💼 Ideias de negócio</button>
+      </div>
+
+      <div class="result" id="exampleBox">
+        <p>Clique em um exemplo acima 👆</p>
+      </div>
+    </section>
+
+    <section class="grid2" id="glossario">
+      <div class="card">
+        <h2>Glossário simples</h2>
+        <div class="searchline">
+          <input id="glossSearch" type="text" placeholder="Buscar termo… (ex: prompt)" />
+          <button class="btn small" id="btnLimpar">Limpar</button>
+        </div>
+
+        <div class="gloss" id="glossList"></div>
+      </div>
+
+      <div class="card" id="prompts">
+        <h2>Gerador de prompts (copiar e colar)</h2>
+
+        <label class="lbl">O que você quer fazer?</label>
+        <select id="tipo">
+          <option value="post">Post para Instagram</option>
+          <option value="curriculo">Melhorar currículo</option>
+          <option value="estudo">Explicar um assunto</option>
+          <option value="roteiro">Roteiro de vídeo curto</option>
+          <option value="ideias">Ideias de negócio</option>
+        </select>
+
+        <label class="lbl">Tema / assunto</label>
+        <input id="tema" type="text" placeholder="Ex: achados da Shopee, matemática, treino…" />
+
+        <label class="lbl">Tom</label>
+        <select id="tom">
+          <option value="simples">Bem simples</option>
+          <option value="divertido">Divertido</option>
+          <option value="profissional">Profissional</option>
+          <option value="motivacional">Motivacional</option>
+        </select>
+
+        <label class="lbl">Tamanho</label>
+        <select id="tamanho">
+          <option value="curto">Curto</option>
+          <option value="medio">Médio</option>
+          <option value="longo">Longo</option>
+        </select>
+
+        <button class="btn" id="btnGerar">Gerar prompt</button>
+
+        <div class="result">
+          <pre id="promptOut">Seu prompt vai aparecer aqui.</pre>
+          <button class="btn ghost small" id="btnCopiar">Copiar</button>
+          <span class="ok" id="copyOk"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="quiz">
+      <h2>Quiz rápido (2 minutos)</h2>
+      <div id="quizBox"></div>
+      <button class="btn" id="btnVerResultado">Ver resultado</button>
+      <div class="result" id="quizResult"></div>
+    </section>
+
+    <footer class="footer">
+      <p>IA Fácil — feito para iniciantes. 💙</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
